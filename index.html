@@ -150,6 +150,9 @@
       .hero h1 .hl { color: var(--accent); }
       .hero p.lead { color: var(--muted); font-size: 1.13rem; margin: 16px 0 24px; max-width: 34rem; }
       .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+      .hero-cta .unified-btn { background: var(--brown); color: var(--brown-ink); }
+      .hero-cta .unified-btn:hover { background: var(--accent-strong); color: #fff; }
+      @media (max-width: 640px) { .hero-cta .unified-btn { flex: 1 1 100%; } }
       .btn {
         border-radius: 12px; padding: 10px 22px; font: inherit; font-weight: 800; cursor: pointer;
         text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 2.9rem;
@@ -1112,6 +1115,7 @@
                   <a href="#story">حكايتنا</a>
                   <a href="#reviews">قالوا عنا</a>
                   <a href="#visit">احجز ترابيزة</a>
+                  <a href="https://elbodzz.github.io/rukn-unified-system/">السيستم الموحّد</a>
                 </nav>
                 <button type="button" className="theme-btn" onClick={toggleTheme} aria-pressed={theme === "dark"} aria-label={theme === "dark" ? "بدّل للوضع الفاتح" : "بدّل للوضع الداكن"} title={theme === "dark" ? "الوضع الفاتح" : "الوضع الداكن"}>
                   {theme === "dark" ? I.sun : I.moon}
@@ -1132,6 +1136,7 @@
                   <a href="#story" onClick={() => setNavOpen(false)}>حكايتنا</a>
                   <a href="#reviews" onClick={() => setNavOpen(false)}>قالوا عنا</a>
                   <a href="#visit" onClick={() => setNavOpen(false)}>احجز ترابيزة</a>
+                  <a href="https://elbodzz.github.io/rukn-unified-system/">السيستم الموحّد</a>
                 </nav>
               </div>
             </header>
@@ -1164,6 +1169,7 @@
                     <div className="hero-cta">
                       <a className="btn btn-primary" href="#menu">اطلب من المنيو</a>
                       <a className="btn btn-ghost" href="#visit">احجز ترابيزة</a>
+                      <a className="btn unified-btn" href="https://elbodzz.github.io/rukn-unified-system/">شوف الترابيزات المتاحة واحجز</a>
                     </div>
                     <div className="hero-stats">
                       <div><b>٤.٩</b><span>تقييم زوارنا</span></div>
