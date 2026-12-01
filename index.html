@@ -352,7 +352,23 @@
         max-height: 92vh; overflow-y: auto; box-shadow: var(--shadow); position: relative;
       }
       .modal .hero-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
-      .modal-close { position: absolute; top: 12px; inset-inline-end: 12px; z-index: 3; background: var(--surface); }
+      .modal-close {
+        position: absolute; top: 14px; inset-inline-end: 14px; z-index: 5;
+        width: 44px; height: 44px; min-width: 44px; min-height: 44px;
+        border-radius: 50%; padding: 0; flex: none;
+        display: grid; place-items: center; cursor: pointer;
+        background: #C9A24B; color: #241509;
+        border: 1px solid rgba(255, 255, 255, 0.78);
+        box-shadow: 0 6px 18px rgba(20, 10, 4, 0.32), 0 1px 4px rgba(20, 10, 4, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+        transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .modal-close svg { width: 20px; height: 20px; display: block; }
+      .modal-close:hover { background: #b8923e; transform: scale(1.06); }
+      .modal-close:active { transform: scale(0.96); }
+      .modal-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(201, 162, 75, 0.5), 0 6px 18px rgba(20, 10, 4, 0.32); }
+      :root[data-theme="dark"] .modal-close { background: #C9A24B; color: #1a0f06; border-color: rgba(255, 255, 255, 0.55); }
+      :root[data-theme="dark"] .modal-close:hover { background: #d4af5a; }
       .modal-body { padding: 22px; }
       .modal-body h3 { font-size: 1.55rem; }
       .modal-body h4 { margin: 18px 0 8px; font-family: "El Messiri", serif; font-size: 1.1rem; }
